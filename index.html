@@ -11,7 +11,7 @@
         <link rel="stylesheet" href="main.css">
 
         <!-- custom font -->
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
         <!-- tailwind -->
         <script src="https://cdn.tailwindcss.com"></script>
@@ -23,150 +23,110 @@
 
     <body>
 
-        <!-- <section class="section">
-
-            <div id="parent">
-
-                <div class="child">Box 1</div>
-                <div class="child">Box 2</div>
-                <div class="child">Box 3</div>
-                <div class="child">Box 4</div>
-
+        <!-- Hero Section -->
+        <section class="min-h-screen flex items-center justify-center px-4 py-12 bg-white">
+            <div class="max-w-4xl w-full text-center">
+                <h1 class="text-3xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-6 md:mb-8 leading-tight tracking-tight">
+                    LET'S COLLAB
+                </h1>
+                <p class="text-base md:text-xl text-gray-600 mb-8 md:mb-12 max-w-2xl mx-auto px-4 font-light leading-relaxed">
+                    I'd love to hear from you. Reach out for collaborations or just a friendly hello.
+                </p>
+                <a href="#contact" class="inline-block bg-black text-white px-8 py-3 md:py-4 font-medium text-xs md:text-base hover:bg-gray-900 transition-colors duration-200">
+                    Contact Me
+                </a>
             </div>
-
-        </section> -->
-
-
-
-
-
-
-
-
-        <section class="m-2 md:m-40">
-
-            <div class="flex flex-col gap-4 items-center md:flex-row md:justify-center">
-
-                <div class="w-80 h-80 flex items-center justify-center text-white font-bold rounded-lg bg-black">Box 1</div>
-                <div class="w-80 h-80 flex items-center justify-center text-white font-bold rounded-lg bg-black">Box 2</div>
-                <div class="w-80 h-80 flex items-center justify-center text-white font-bold rounded-lg bg-black">Box 3</div>
-                <div class="w-80 h-80 flex items-center justify-center text-white font-bold rounded-lg bg-black">Box 4</div>
-
-            </div>
-
         </section>
-       
-
-
-
-
-
-
-
-
-
-
-
-        <section class="overflow-hidden rounded-lg border border-gray-200 shadow-md m-40">
-
-            <table class="w-full border-collapse bg-white text-left text-sm text-gray-500 font-['Montserrat']">
-    
-                <thead class="bg-gray-50">
-                    <tr>
-                        <th scope="col" class="px-6 py-4 font-bold text-gray-900">Part Name</th>
-                        <th scope="col" class="px-6 py-4 font-bold text-gray-900">Tailwind Class</th>
-                        <th scope="col" class="px-6 py-4 font-bold text-gray-900">Description</th>
-                    </tr>
-                </thead>
-
-                <tbody class="divide-y divide-gray-100 border-t border-gray-100">
-                    <tr class="hover:bg-gray-50 transition-colors">
-                        <td class="px-6 py-4 font-medium text-gray-900">Header Cell</td>
-                        <td class="px-6 py-4"><code>font-bold</code></td>
-                        <td>The <strong>&lt;th&gt;</strong> tag. It labels the column.</td>
-                    </tr>
-
-                    <tr class="hover:bg-gray-50 transition-colors">
-                        <td class="px-6 py-4 font-medium text-gray-900">Data Cell</td>
-                        <td class="px-6 py-4"><code>px-6 py-4</code></td>
-                        <td>The <strong>&lt;td&gt;</strong> tag. The actual content.</td>
-                    </tr>
-
-                    <tr class="hover:bg-gray-50 transition-colors">
-                        <td class="px-6 py-4 font-medium text-gray-900">Row Hover</td>
-                        <td class="px-6 py-4"><code>hover:bg-gray-50</code></td>
-                        <td>Changes the row background on mouse-over.</td>
-                    </tr>
-                </tbody>
-            </table>
-
-        </section>
-
-
-
-
-
-
-
-
-
 
         <section
         id="contact"
-        class="mb-20 py-20 container mx-auto px-6 min-h-screen flex flex-col justify-center bg-white"
+        class="py-20 md:py-32 px-4 md:px-6 bg-gray-50"
         >
-        <h2 class="text-3xl text-gray-800 font-bold text-center mb-12">
-            Contact Me
-        </h2>
-
-        <form class='w-full max-w-lg lg:max-w-xl mx-auto' id='contact-form' method='POST' name='contact'>
-            <input type="hidden" name="form-name" value="contact" />
-
-            <div class="mb-6">
-            <input
-                id="form-field"
-                name="name"
-                type="text"
-                placeholder="Your Name"
-                class="w-full px-4 py-2 border focus:outline-none focus:border-blue-500"
-                required
-            />
-            </div>
-            <div class="mb-6">
-            <input
-                id="form-field"
-                type="email"
-                name="email"
-                placeholder="Imong Email"
-                class="w-full px-4 py-2 border focus:outline-none focus:border-blue-500"
-                required
-            />
-            </div>
-            <div class="mb-6">
-            <textarea
-                id="form-field"
-                name="message"
-                rows="4"
-                placeholder="Your Message"
-                class="w-full px-4 py-2 border focus:outline-none focus:border-blue-500"
-                required
-            ></textarea>
+        <div class="max-w-2xl mx-auto">
+            <div class="mb-12 md:mb-16">
+                <p class="text-sm font-light text-gray-500 uppercase tracking-widest mb-4">Get in Touch</p>
+                <h2 class="text-2xl md:text-5xl font-bold text-gray-900 leading-tight">
+                    Send me a message
+                </h2>
             </div>
 
-            <button
-            type="submit"
-            class="cta-dark w-full bg-gray-800 text-gray-200 transition duration-300 text-xs font-medium tracking-widest border border-transparent px-6 py-3 mt-4 xl:mt-28 hover:bg-white hover:text-gray-800 hover:border hover:border-gray-800 md:px-12 md:text-sm"
-            >
-            SEND MESSAGE
-            </button>
+            <form class='w-full space-y-6' id='contact-form' method='POST' name='contact'>
+                <input type="hidden" name="form-name" value="contact" />
 
-        </form>
+                <div class="space-y-2">
+                <label for="name" class="block text-sm font-medium text-gray-900">Your Name</label>
+                <input
+                    id="name"
+                    name="name"
+                    type="text"
+                    placeholder="John Doe"
+                    class="w-full px-0 py-3 border-b border-gray-300 bg-transparent focus:outline-none focus:border-gray-900 focus:ring-0 transition-colors"
+                    required
+                />
+                </div>
 
-        <div
-            id="form-message"
-            class="mt-6 text-sm font-medium px-4 py-2 rounded w-full max-w-lg lg:max-w-xl mx-auto h-10 opacity-0"
-            aria-hidden="true"
-        ></div>
+                <div class="space-y-2">
+                <label for="email" class="block text-sm font-medium text-gray-900">Email Address</label>
+                <input
+                    id="email"
+                    type="email"
+                    name="email"
+                    placeholder="john@example.com"
+                    class="w-full px-0 py-3 border-b border-gray-300 bg-transparent focus:outline-none focus:border-gray-900 focus:ring-0 transition-colors"
+                    required
+                />
+                </div>
+
+                <div class="space-y-2">
+                <label for="contact" class="block text-sm font-medium text-gray-900">Contact Number (Optional)</label>
+                <input
+                    id="contact"
+                    name="contact"
+                    type="tel"
+                    placeholder="09XX-XXX-XXXX"
+                    class="w-full px-0 py-3 border-b border-gray-300 bg-transparent focus:outline-none focus:border-gray-900 focus:ring-0 transition-colors"
+                />
+                </div>
+
+                <div class="space-y-2 pt-4">
+                <label for="message" class="block text-sm font-medium text-gray-900">Message</label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Your message here..."
+                    class="w-full px-0 py-3 border-b border-gray-300 bg-transparent focus:outline-none focus:border-gray-900 focus:ring-0 transition-colors resize-none"
+                    required
+                ></textarea>
+                </div>
+
+                <div class="pt-8">
+                <button
+                type="submit"
+                class="w-full bg-black text-white py-3 md:py-4 font-medium text-xs md:text-base hover:bg-gray-900 transition-colors duration-200"
+                >
+                Send Message
+                </button>
+                </div>
+
+            </form>
+
+            <div
+                id="form-message"
+                class="mt-6 text-sm font-medium px-4 py-3 rounded-lg w-full text-center opacity-0 transition-opacity duration-300"
+                aria-hidden="true"
+            ></div>
+
+            <div class="mt-6 pt-6 border-t border-gray-300 text-center">
+                <!-- <p class="text-sm text-gray-600 mb-6">Or view all previous submissions:</p> -->
+                <a href="submissions.html" class="inline-flex items-center text-gray-900 hover:text-black font-medium text-sm transition-colors">
+                    <svg class="w-4 h-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path>
+                    </svg>
+                    View All Submissions
+                </a>
+            </div>
+        </div>
         </section>
 
 
